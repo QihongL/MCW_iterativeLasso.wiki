@@ -74,3 +74,12 @@ note that when
 - 3. `master.json` (or `master.yaml`)
 - 4. `setupJobs.py master.json`
  
+
+
+# parameters file:
+
+**notes for `.json` file **
+[...] starts and ends an array
+matlab has a json parser
+
+**notes for `.yaml` file **
