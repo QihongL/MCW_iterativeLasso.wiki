@@ -49,19 +49,14 @@ rowfilter and colfilter are filtered data. In particular, outlying voxels and vo
 
 
 
+## we might try elastic net 
+lasso: sum|B|
+ridge: sum(B^2)
+elastic net: a * sum|B| + (1-a) * sum(B^2), and a takes value from [0,1]
+by combining the penalties from lasso and ridge, the goal is to make the solution sparse but also collect some correlated signals. 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+note that when 
+- elastic net ~> lasso as a ~> 1 
+- elastic net ~> ridge as a ~> 0
 
 
