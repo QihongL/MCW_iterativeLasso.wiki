@@ -77,6 +77,7 @@ note that when
 
 
 # parameters file:
+it consists a set of parameters that guide the execution of the iterative lasso program 
 
 **notes for `.json` file**
 [...] starts and ends an array
