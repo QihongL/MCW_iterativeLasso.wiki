@@ -1,6 +1,6 @@
 # # MCW_iterativeLasso
 Welcome to the MCW_iterativeLasso wiki!
-GOAL: Run iterative lasso on the MCW data set. 
+- GOAL: Run iterative lasso on the MCW data set. 
 
 The iterative lasso code was adapted from knowledge and concepts lab github, which can be retrieved from this link: https://github.com/UWKCL/iterativelasso
 
@@ -60,3 +60,17 @@ note that when
 - elastic net ~> ridge as a ~> 0
 
 
+
+
+
+### how to run iterative lasso
+
+`iterativelasso.m`: the code that does iterative lasso, core code, we shouldn't need to change it.  
+
+
+**STEPS: **
+- 1. `stub.json` (or `stub.yaml`)
+- 2. `expand stub.py stub.json - key`
+- 3. `master.json` (or `master.yaml`)
+- 4. `setupJobs.py master.json`
+ 
