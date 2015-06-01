@@ -78,8 +78,8 @@ note that when
 
 # parameters file:
 
-**notes for `.json` file **
+**notes for `.json` file**
 [...] starts and ends an array
 matlab has a json parser
 
-**notes for `.yaml` file **
+**notes for `.yaml` file**
