@@ -21,7 +21,7 @@ rowfilter and colfilter are filtered data. In particular, outlying voxels and vo
 
 
 
-## notes 6/1: 
+## fMRI meeting 6/1 notes: 
 
 ### data for subject1: 
 - X = numItems x numVoxels, matrix
