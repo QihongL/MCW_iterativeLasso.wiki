@@ -16,7 +16,7 @@ The iterative lasso code was adapted from knowledge and concepts lab github, whi
 
 rowfilter and colfilter are filtered data. In particular, outlying voxels and voxels that never active (always 0) were removed. 
   
-Objectives:
+**Objectives:**
 - classifcation: animals vs. artifacts, animals vs. non-animal words, animals vs. everything else, artifacts vs. non-artifacts words, etc. 
 
 
